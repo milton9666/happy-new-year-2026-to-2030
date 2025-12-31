@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Happy New Year 2026 - A spectacular celebration marking the transition from 2025 to 2026"
+    />
+    <meta
+      name="keywords"
+      content="New Year 2026, Celebration, Happy New Year, 2025 to 2026"
+    />
+    <title>Happy New Year 2026 | Celebration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="fireworksCanvas" class="fireworks-canvas"></canvas>
+    <canvas id="particlesCanvas" class="particles-canvas"></canvas>
+    <canvas id="snowCanvas" class="snow-canvas"></canvas>
+    <canvas id="celebrationCanvas" class="celebration-overlay"></canvas>
+    <div class="january-message" id="januaryMessage">✨ Happy New Year! ✨</div>
+
+    <div class="gradient-bg"></div>
+
+    <div class="container">
+      <header class="header">
+        <nav class="nav">
+          <div class="logo">NY2026</div>
+          <button
+            class="music-toggle"
+            id="musicToggle"
+            aria-label="Toggle music"
+          >
+            <span class="music-icon">🎵</span>
+          </button>
+          <button class="snow-toggle" id="snowToggle" aria-label="Toggle snow">
+            <span class="snow-icon">❄️</span>
+          </button>
+        </nav>
+      </header>
+
+      <main class="main-content">
+        <section class="hero-section">
+          <div class="year-transition">
+            <span class="year-old" id="yearOld">2025</span>
+            <span class="transition-arrow">→</span>
+            <span class="year-new" id="yearNew">2026</span>
+          </div>
+
+          <h1 class="main-title">
+            <span class="title-line">Happy New Year</span>
+            <span class="year-highlight">2026</span>
+          </h1>
+
+          <p class="subtitle">Goodbye 2025. Welcome 2026.</p>
+
+          <div class="countdown-container">
+            <p class="countdown-label">Time until New Year 2026</p>
+            <div class="countdown" id="countdown">
+              <div class="countdown-item">
+                <span class="countdown-value" id="days">00</span>
+                <span class="countdown-label-small">Days</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="hours">00</span>
+                <span class="countdown-label-small">Hours</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="minutes">00</span>
+                <span class="countdown-label-small">Minutes</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="seconds">00</span>
+                <span class="countdown-label-small">Seconds</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-buttons">
+            <button class="btn btn-primary" id="celebrateBtn">
+              <span class="btn-text">Celebrate</span>
+              <span class="btn-icon">🎉</span>
+            </button>
+            <button class="btn btn-secondary" id="shareBtn">
+              <span class="btn-text">Share Wishes</span>
+              <span class="btn-icon">✨</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="message-section">
+          <div class="glass-card message-card">
+            <div class="quote-carousel" id="quoteCarousel">
+              <div class="quote active">
+                <p class="quote-text">
+                  May 2026 bring new opportunities, peace, success, and
+                  happiness.
+                </p>
+              </div>
+              <div class="quote">
+                <p class="quote-text">
+                  A new chapter begins. Make it extraordinary.
+                </p>
+              </div>
+              <div class="quote">
+                <p class="quote-text">
+                  Embrace the future with hope and courage.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="wishes-section">
+          <div class="wishes-grid">
+            <div class="wish-card glass-card">
+              <span class="wish-icon">🌟</span>
+              <h3>New Beginnings</h3>
+              
+              <p>Every moment is a fresh start</p>
+            </div>
+            <div class="wish-card glass-card">
+              <span class="wish-icon">💫</span>
+              <h3>Dreams Come True</h3>
+              <p>Turn aspirations into reality</p>
+            </div>
+            <div class="wish-card glass-card">
+              <span class="wish-icon">🎊</span>
+              <h3>Celebrate Life</h3>
+              <p>Cherish every precious moment</p>
+            </div>
+            <div class="wish-card glass-card">
+              <span class="wish-icon">🎉</span>
+              <h3>Endless Possibilities</h3>
+              <p>The future is yours to shape</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="footer-text">Wishing you a bright and successful 2026 ✨</p>
+        <p class="footer-copy">
+          © 2026 New Year Celebration | Created by Milton
+        </p>
+      </footer>
+    </div>
+
+    <audio id="celebrationMusic" loop preload="auto" autoplay muted>
+      <source src="music/celebration.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
